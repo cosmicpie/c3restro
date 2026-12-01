@@ -255,7 +255,7 @@
 
         const grid = document.createElement("div");
         grid.className = "dish-grid";
-        category.dishes.forEach((dish) => grid.appendChild(buildDishCard(dish)));
+        category.dishes.forEach((dish) => grid.appendChild(buildDishCard(dish, category)));
         section.append(heading, grid);
         menuRoot.appendChild(section);
       });
@@ -272,17 +272,31 @@
       }
     }
 
-    function buildDishCard(dish) {
+    function buildDishCard(dish, category) {
       const card = document.createElement("article");
       card.className = "dish-card";
       card.dataset.dishId = String(dish.id);
       card.dataset.searchText = (dish.name + " " + (dish.description || "")).toLowerCase();
 
+      const photoFrame = document.createElement("div");
+      photoFrame.className = "dish-photo-frame";
+      const categoryPhoto = document.createElement("img");
+      categoryPhoto.className = "dish-photo category-photo";
+      categoryPhoto.alt = "";
+      categoryPhoto.loading = "lazy";
+      categoryPhoto.addEventListener("error", () => categoryPhoto.remove(), { once: true });
+      if (category.image) categoryPhoto.src = category.image;
+      else categoryPhoto.hidden = true;
+      photoFrame.appendChild(categoryPhoto);
+
       const image = document.createElement("img");
       image.className = "dish-photo dish-photo-pending";
       image.alt = dish.name;
       image.loading = "lazy";
-      image.addEventListener("load", () => image.classList.remove("dish-photo-pending"), { once: true });
+      image.addEventListener("load", () => {
+        image.classList.remove("dish-photo-pending");
+        categoryPhoto.hidden = true;
+      }, { once: true });
       const imageSlug = dish.name
         .normalize("NFKD")
         .replace(/[\u0300-\u036f]/g, "")
@@ -302,7 +316,8 @@
         }
       });
       image.src = imageCandidates[imageIndex];
-      card.appendChild(image);
+      photoFrame.appendChild(image);
+      card.appendChild(photoFrame);
 
       const copy = document.createElement("div");
       copy.className = "dish-copy";

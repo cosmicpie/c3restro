@@ -278,14 +278,18 @@ button { color: inherit; }
     radial-gradient(ellipse at 12% 30%, rgba(236, 218, 174, .45), transparent 34rem),
     linear-gradient(115deg, rgba(255,255,255,.75), rgba(247,244,235,.86));
 }
-.about-layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, .95fr); align-items: center; gap: clamp(40px, 7vw, 90px); }
-.about-photo-frame { position: relative; min-height: 420px; overflow: hidden; border: 1px solid transparent; border-radius: var(--radius-large); background: linear-gradient(140deg, #ede1c3, #d5d4cf 54%, #ead7a4) border-box; box-shadow: 0 22px 52px rgba(84, 66, 29, .16), inset 0 1px 0 white; }
-.about-photo-frame::before { position: absolute; z-index: 0; inset: 10px; border: 1px solid rgba(255,255,255,.6); border-radius: 24px; content: ""; pointer-events: none; }
-.about-photo-frame img { width: 100%; height: 100%; min-height: 420px; object-fit: cover; }
+.about-layout { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); align-items: center; gap: clamp(38px, 6vw, 76px); }
+.about-gallery { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(150px, .8fr); grid-template-rows: repeat(2, minmax(0, 1fr)); gap: 13px; min-height: 540px; }
+.about-photo-frame { position: relative; min-width: 0; min-height: 0; margin: 0; overflow: hidden; border: 1px solid transparent; border-radius: var(--radius-large); background: linear-gradient(140deg, #ede1c3, #d5d4cf 54%, #ead7a4) border-box; box-shadow: 0 22px 52px rgba(84, 66, 29, .16), inset 0 1px 0 white; }
+.about-photo-frame::before { position: absolute; z-index: 1; inset: 9px; border: 1px solid rgba(255,255,255,.68); border-radius: 22px; content: ""; pointer-events: none; }
+.about-photo-frame img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; filter: saturate(1.04) contrast(1.03); }
+.about-photo-main { grid-row: 1 / span 2; min-height: 540px; }
+.about-photo-entrance, .about-photo-side { min-height: 0; }
 .about-photo-frame.image-missing { background: radial-gradient(circle at 72% 20%, rgba(255,255,255,.8), transparent 24%), linear-gradient(140deg, #f1e5c5, #e8e7e0 58%, #d8c58f); }
-.about-photo-caption { position: absolute; right: 22px; bottom: 22px; padding: 9px 13px; border: 1px solid rgba(255,255,255,.68); border-radius: var(--radius-pill); background: rgba(255, 254, 250, .75); color: #5f5133; font-size: 10px; backdrop-filter: blur(12px); }
+.about-photo-caption { position: absolute; z-index: 2; right: 15px; bottom: 15px; max-width: calc(100% - 30px); padding: 8px 11px; border: 1px solid rgba(255,255,255,.72); border-radius: var(--radius-pill); background: rgba(255, 254, 250, .82); color: #5f5133; font-size: 10px; line-height: 1.3; backdrop-filter: blur(12px); }
 .about-copy h2 { margin-bottom: 18px; }
 .about-copy > p:not(.eyebrow) { max-width: 530px; color: #6d6559; font-size: 14px; line-height: 1.85; }
+.about-copy > .about-lead { margin: -3px 0 13px; color: #4e4434; font-family: Georgia, serif; font-size: 18px; line-height: 1.55; }
 .about-highlights { display: grid; gap: 10px; margin: 25px 0; padding: 0; list-style: none; }
 .about-highlights li { display: flex; align-items: center; gap: 11px; color: #49443b; font-size: 12px; }
 .highlight-icon { width: 29px; height: 29px; display: grid; flex: 0 0 auto; place-items: center; border-radius: 50%; background: rgba(255,255,255,.67); font-size: 14px; }
@@ -424,7 +428,9 @@ button { color: inherit; }
   transition: border-color .2s ease, box-shadow .2s ease, transform .2s ease;
 }
 .dish-card:hover { border-color: rgba(178, 138, 54, .42); box-shadow: var(--shadow-soft); transform: translateY(-1px); }
-.dish-photo { width: 100%; height: 126px; object-fit: cover; border-bottom: 1px solid rgba(178,138,54,.15); }
+.dish-photo-frame { position: relative; width: 100%; height: 126px; overflow: hidden; border-bottom: 1px solid rgba(178,138,54,.15); background: linear-gradient(135deg, #f3ead2, #e6e8e5 58%, #d8c48c); }
+.dish-photo { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.dish-photo-frame .dish-photo-pending { opacity: 0; }
 .dish-photo-pending { opacity: 0; }
 .dish-photo.image-missing { display: none; }
 .dish-copy { padding: 14px 15px 7px; }
@@ -553,14 +559,17 @@ button { color: inherit; }
   .speciality-copy small { font-size: 8px; }
   .speciality-copy strong { font-size: 17px; }
   .speciality-copy > span { font-size: 9px; }
-  .about-section { padding-block: 55px; }
-  .about-layout { grid-template-columns: 1fr; gap: 25px; }
-  .about-photo-frame, .about-photo-frame img { min-height: 270px; max-height: 300px; border-radius: 22px; }
-  .about-photo-frame img { object-fit: cover; }
-  .about-photo-frame::before { inset: 8px; border-radius: 15px; }
-  .about-photo-caption { right: 16px; bottom: 16px; font-size: 9px; }
+  .about-section { padding-block: 62px; }
+  .about-layout { grid-template-columns: 1fr; gap: 30px; }
+  .about-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: 250px 145px; gap: 10px; min-height: 0; }
+  .about-photo-frame { border-radius: 20px; }
+  .about-photo-main { grid-column: 1 / -1; grid-row: 1; min-height: 0; }
+  .about-photo-entrance, .about-photo-side { min-height: 0; }
+  .about-photo-frame::before { inset: 7px; border-radius: 14px; }
+  .about-photo-caption { right: 11px; bottom: 11px; font-size: 9px; }
   .about-copy h2 { font-size: 36px; }
   .about-copy > p:not(.eyebrow) { font-size: 13px; }
+  .about-copy > .about-lead { font-size: 17px; }
   .about-highlights { margin: 19px 0; gap: 8px; }
   .ambience-section { grid-template-columns: 1fr; gap: 19px; padding-block: 35px; }
   .ambience-visual, .ambience-visual img { min-height: 210px; max-height: 230px; }
@@ -603,7 +612,7 @@ button { color: inherit; }
   .category-count { font-size: 9px; }
   .dish-grid { grid-template-columns: 1fr; gap: 9px; }
   .dish-card { border-radius: 15px; }
-  .dish-photo { height: 118px; }
+  .dish-photo-frame { height: 118px; }
   .dish-copy { padding: 12px 13px 5px; }
   .dish-title-row h3 { max-width: none; font-size: 17px; line-height: 1.28; overflow-wrap: anywhere; }
   .dish-description { margin-top: 4px; font-size: 10px; }

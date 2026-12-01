@@ -116,7 +116,8 @@ window.C3_MENU_DATA = [
           }
         ]
       }
-    ]
+    ],
+    "image": "assets/img/featured-pizza.jpg"
   },
   {
     "id": 2,
@@ -276,7 +277,8 @@ window.C3_MENU_DATA = [
           }
         ]
       }
-    ]
+    ],
+    "image": "assets/img/category-sandwich.webp"
   },
   {
     "id": 3,
@@ -324,7 +326,8 @@ window.C3_MENU_DATA = [
           }
         ]
       }
-    ]
+    ],
+    "image": "assets/img/category-baked-samosa.webp"
   },
   {
     "id": 4,
@@ -400,7 +403,8 @@ window.C3_MENU_DATA = [
           }
         ]
       }
-    ]
+    ],
+    "image": "assets/img/featured-thali.jpg"
   },
   {
     "id": 5,
@@ -518,7 +522,8 @@ window.C3_MENU_DATA = [
           }
         ]
       }
-    ]
+    ],
+    "image": "assets/img/category-starter.webp"
   },
   {
     "id": 6,
@@ -1004,7 +1009,8 @@ window.C3_MENU_DATA = [
           }
         ]
       }
-    ]
+    ],
+    "image": "assets/img/category-sabzi.webp"
   },
   {
     "id": 7,
@@ -1464,7 +1470,8 @@ window.C3_MENU_DATA = [
           }
         ]
       }
-    ]
+    ],
+    "image": "assets/img/featured-paneer.jpg"
   },
   {
     "id": 8,
@@ -1526,7 +1533,8 @@ window.C3_MENU_DATA = [
           }
         ]
       }
-    ]
+    ],
+    "image": "assets/img/category-tandoor.webp"
   },
   {
     "id": 9,
@@ -1742,7 +1750,8 @@ window.C3_MENU_DATA = [
           }
         ]
       }
-    ]
+    ],
+    "image": "assets/img/category-roti-naan.webp"
   },
   {
     "id": 10,
@@ -1870,7 +1879,8 @@ window.C3_MENU_DATA = [
           }
         ]
       }
-    ]
+    ],
+    "image": "assets/img/category-rice.webp"
   },
   {
     "id": 11,
@@ -2016,7 +2026,8 @@ window.C3_MENU_DATA = [
           }
         ]
       }
-    ]
+    ],
+    "image": "assets/img/category-paratha.webp"
   },
   {
     "id": 12,
@@ -2274,7 +2285,8 @@ window.C3_MENU_DATA = [
           }
         ]
       }
-    ]
+    ],
+    "image": "assets/img/category-nashta.webp"
   },
   {
     "id": 13,
@@ -2378,7 +2390,8 @@ window.C3_MENU_DATA = [
           }
         ]
       }
-    ]
+    ],
+    "image": "assets/img/category-salad.webp"
   },
   {
     "id": 14,
@@ -2426,139 +2439,8 @@ window.C3_MENU_DATA = [
           }
         ]
       }
-    ]
-  },
-  {
-    "id": 15,
-    "name": "South Indian",
-    "dishes": [
-      {
-        "id": 157,
-        "name": "Plain Dosa",
-        "description": "",
-        "image": "",
-        "soldOut": false,
-        "prices": [
-          {
-            "id": 189,
-            "label": "Single",
-            "price": 120
-          }
-        ]
-      },
-      {
-        "id": 158,
-        "name": "Masala Dosa",
-        "description": "",
-        "image": "assets/uploads/35450b009ce0650b063440e6a8a9f8e1.webp",
-        "soldOut": false,
-        "prices": [
-          {
-            "id": 190,
-            "label": "Single",
-            "price": 145
-          }
-        ]
-      },
-      {
-        "id": 159,
-        "name": "Paneer Dosa",
-        "description": "",
-        "image": "",
-        "soldOut": false,
-        "prices": [
-          {
-            "id": 191,
-            "label": "Single",
-            "price": 180
-          }
-        ]
-      },
-      {
-        "id": 160,
-        "name": "Butter Masala Dosa",
-        "description": "",
-        "image": "",
-        "soldOut": false,
-        "prices": [
-          {
-            "id": 192,
-            "label": "Single",
-            "price": 190
-          }
-        ]
-      },
-      {
-        "id": 161,
-        "name": "Paneer Cheese Dosa",
-        "description": "",
-        "image": "",
-        "soldOut": false,
-        "prices": [
-          {
-            "id": 193,
-            "label": "Single",
-            "price": 205
-          }
-        ]
-      },
-      {
-        "id": 162,
-        "name": "Onion Uttapam",
-        "description": "",
-        "image": "",
-        "soldOut": false,
-        "prices": [
-          {
-            "id": 194,
-            "label": "Single",
-            "price": 120
-          }
-        ]
-      },
-      {
-        "id": 163,
-        "name": "Uttapam",
-        "description": "",
-        "image": "",
-        "soldOut": false,
-        "prices": [
-          {
-            "id": 195,
-            "label": "Single",
-            "price": 145
-          }
-        ]
-      },
-      {
-        "id": 164,
-        "name": "Veg Uttapam",
-        "description": "",
-        "image": "",
-        "soldOut": false,
-        "prices": [
-          {
-            "id": 196,
-            "label": "Single",
-            "price": 155
-          }
-        ]
-      },
-      {
-        "id": 165,
-        "name": "Rava (verify naam)",
-        "description": "",
-        "image": "",
-        "soldOut": false,
-        "prices": [
-          {
-            "id": 197,
-            "label": "Single",
-            "price": 120
-          }
-        ]
-      }
-    ]
+    ],
+    "image": "assets/img/category-punjabi-tadka.webp"
   },
   {
     "id": 16,
@@ -2858,7 +2740,8 @@ window.C3_MENU_DATA = [
           }
         ]
       }
-    ]
+    ],
+    "image": "assets/img/category-chinese.webp"
   },
   {
     "id": 17,
@@ -2968,7 +2851,8 @@ window.C3_MENU_DATA = [
           }
         ]
       }
-    ]
+    ],
+    "image": "assets/img/category-dal.webp"
   },
   {
     "id": 18,
@@ -3002,7 +2886,8 @@ window.C3_MENU_DATA = [
           }
         ]
       }
-    ]
+    ],
+    "image": "assets/img/category-maggi.webp"
   },
   {
     "id": 19,
@@ -3036,6 +2921,7 @@ window.C3_MENU_DATA = [
           }
         ]
       }
-    ]
+    ],
+    "image": "assets/img/category-pav-bhaji.webp"
   }
 ];
