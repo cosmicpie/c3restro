@@ -5,7 +5,7 @@ window.C3_CONFIG = {
   callNumber: "",
   parcelCharge: 10,
   address: "Nagziri, Ujjain, Madhya Pradesh 456010",
-  mapUrl: "https://maps.app.goo.gl/wZPQtfghTHeJX8C96",
+  mapUrl: "https://maps.app.goo.gl/6MocvY2v3zeJTq5w7",
   instagramUrl: "https://www.instagram.com/c3restro/",
   zomatoUrl: "https://zoma.to/r/22106566"
 };
