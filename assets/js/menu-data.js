@@ -1,6 +1,117 @@
 // Static snapshot of visible dishes exported from database.db.
 window.C3_MENU_DATA = [
   {
+    "id": 17,
+    "name": "Dal",
+    "dishes": [
+      {
+        "id": 187,
+        "name": "Plain Dal",
+        "description": "",
+        "image": "",
+        "soldOut": false,
+        "prices": [
+          {
+            "id": 219,
+            "label": "Half",
+            "price": 110
+          },
+          {
+            "id": 220,
+            "label": "Full",
+            "price": 120
+          }
+        ]
+      },
+      {
+        "id": 188,
+        "name": "Jeera Dal",
+        "description": "",
+        "image": "",
+        "soldOut": false,
+        "prices": [
+          {
+            "id": 221,
+            "label": "Half",
+            "price": 120
+          },
+          {
+            "id": 222,
+            "label": "Full",
+            "price": 145
+          }
+        ]
+      },
+      {
+        "id": 189,
+        "name": "Dal Fry",
+        "description": "",
+        "image": "",
+        "soldOut": false,
+        "prices": [
+          {
+            "id": 223,
+            "label": "Half",
+            "price": 135
+          },
+          {
+            "id": 224,
+            "label": "Full",
+            "price": 180
+          }
+        ]
+      },
+      {
+        "id": 190,
+        "name": "Dal Tadka",
+        "description": "",
+        "image": "",
+        "soldOut": false,
+        "prices": [
+          {
+            "id": 225,
+            "label": "Half",
+            "price": 135
+          },
+          {
+            "id": 226,
+            "label": "Full",
+            "price": 180
+          }
+        ]
+      },
+      {
+        "id": 191,
+        "name": "Dal Butter",
+        "description": "",
+        "image": "",
+        "soldOut": false,
+        "prices": [
+          {
+            "id": 227,
+            "label": "Full",
+            "price": 180
+          }
+        ]
+      },
+      {
+        "id": 192,
+        "name": "Dal Khadi Mitti",
+        "description": "",
+        "image": "",
+        "soldOut": false,
+        "prices": [
+          {
+            "id": 228,
+            "label": "Full",
+            "price": 190
+          }
+        ]
+      }
+    ],
+    "image": "assets/img/category-dal.webp"
+  },
+  {
     "id": 1,
     "name": "Pizza",
     "dishes": [
@@ -2030,265 +2141,6 @@ window.C3_MENU_DATA = [
     "image": "assets/img/category-paratha.webp"
   },
   {
-    "id": 12,
-    "name": "Nashta",
-    "dishes": [
-      {
-        "id": 129,
-        "name": "Chai",
-        "description": "",
-        "image": "",
-        "soldOut": false,
-        "prices": [
-          {
-            "id": 161,
-            "label": "Single",
-            "price": 20
-          }
-        ]
-      },
-      {
-        "id": 130,
-        "name": "Coffee",
-        "description": "",
-        "image": "",
-        "soldOut": false,
-        "prices": [
-          {
-            "id": 162,
-            "label": "Single",
-            "price": 30
-          }
-        ]
-      },
-      {
-        "id": 131,
-        "name": "Doodh",
-        "description": "",
-        "image": "",
-        "soldOut": false,
-        "prices": [
-          {
-            "id": 163,
-            "label": "Single",
-            "price": 35
-          }
-        ]
-      },
-      {
-        "id": 132,
-        "name": "Poha",
-        "description": "",
-        "image": "",
-        "soldOut": false,
-        "prices": [
-          {
-            "id": 164,
-            "label": "Single",
-            "price": 20
-          }
-        ]
-      },
-      {
-        "id": 133,
-        "name": "Jalebi",
-        "description": "",
-        "image": "",
-        "soldOut": false,
-        "prices": [
-          {
-            "id": 165,
-            "label": "Single",
-            "price": 25
-          }
-        ]
-      },
-      {
-        "id": 134,
-        "name": "Imarti",
-        "description": "",
-        "image": "",
-        "soldOut": false,
-        "prices": [
-          {
-            "id": 166,
-            "label": "Single",
-            "price": 35
-          }
-        ]
-      },
-      {
-        "id": 135,
-        "name": "Kachori",
-        "description": "",
-        "image": "",
-        "soldOut": false,
-        "prices": [
-          {
-            "id": 167,
-            "label": "Single",
-            "price": 25
-          }
-        ]
-      },
-      {
-        "id": 136,
-        "name": "Kachori Sev Chutney",
-        "description": "",
-        "image": "",
-        "soldOut": false,
-        "prices": [
-          {
-            "id": 168,
-            "label": "Single",
-            "price": 30
-          }
-        ]
-      },
-      {
-        "id": 137,
-        "name": "Dahi Kachori",
-        "description": "",
-        "image": "",
-        "soldOut": false,
-        "prices": [
-          {
-            "id": 169,
-            "label": "Single",
-            "price": 40
-          }
-        ]
-      },
-      {
-        "id": 138,
-        "name": "Samosa",
-        "description": "",
-        "image": "",
-        "soldOut": false,
-        "prices": [
-          {
-            "id": 170,
-            "label": "Single",
-            "price": 25
-          }
-        ]
-      },
-      {
-        "id": 139,
-        "name": "Samosa Sev Chutney",
-        "description": "",
-        "image": "",
-        "soldOut": false,
-        "prices": [
-          {
-            "id": 171,
-            "label": "Single",
-            "price": 30
-          }
-        ]
-      },
-      {
-        "id": 140,
-        "name": "Aloo Bada",
-        "description": "",
-        "image": "",
-        "soldOut": false,
-        "prices": [
-          {
-            "id": 172,
-            "label": "Single",
-            "price": 25
-          }
-        ]
-      },
-      {
-        "id": 141,
-        "name": "Aloo Bada Sev Chutney",
-        "description": "",
-        "image": "",
-        "soldOut": false,
-        "prices": [
-          {
-            "id": 173,
-            "label": "Single",
-            "price": 30
-          }
-        ]
-      },
-      {
-        "id": 142,
-        "name": "Bread Bada",
-        "description": "",
-        "image": "",
-        "soldOut": false,
-        "prices": [
-          {
-            "id": 174,
-            "label": "Single",
-            "price": 25
-          }
-        ]
-      },
-      {
-        "id": 143,
-        "name": "Bread Bada Sev Chutney",
-        "description": "",
-        "image": "",
-        "soldOut": false,
-        "prices": [
-          {
-            "id": 175,
-            "label": "Single",
-            "price": 35
-          }
-        ]
-      },
-      {
-        "id": 144,
-        "name": "Khaman",
-        "description": "",
-        "image": "",
-        "soldOut": false,
-        "prices": [
-          {
-            "id": 176,
-            "label": "Single",
-            "price": 20
-          }
-        ]
-      },
-      {
-        "id": 145,
-        "name": "Papdi",
-        "description": "",
-        "image": "",
-        "soldOut": false,
-        "prices": [
-          {
-            "id": 177,
-            "label": "Single",
-            "price": 35
-          }
-        ]
-      },
-      {
-        "id": 146,
-        "name": "Fafde",
-        "description": "",
-        "image": "",
-        "soldOut": false,
-        "prices": [
-          {
-            "id": 178,
-            "label": "Single",
-            "price": 35
-          }
-        ]
-      }
-    ],
-    "image": "assets/img/category-nashta.webp"
-  },
-  {
     "id": 13,
     "name": "Salad",
     "dishes": [
@@ -2742,117 +2594,6 @@ window.C3_MENU_DATA = [
       }
     ],
     "image": "assets/img/category-chinese.webp"
-  },
-  {
-    "id": 17,
-    "name": "Dal",
-    "dishes": [
-      {
-        "id": 187,
-        "name": "Plain Dal",
-        "description": "",
-        "image": "",
-        "soldOut": false,
-        "prices": [
-          {
-            "id": 219,
-            "label": "Half",
-            "price": 110
-          },
-          {
-            "id": 220,
-            "label": "Full",
-            "price": 120
-          }
-        ]
-      },
-      {
-        "id": 188,
-        "name": "Jeera Dal",
-        "description": "",
-        "image": "",
-        "soldOut": false,
-        "prices": [
-          {
-            "id": 221,
-            "label": "Half",
-            "price": 120
-          },
-          {
-            "id": 222,
-            "label": "Full",
-            "price": 145
-          }
-        ]
-      },
-      {
-        "id": 189,
-        "name": "Dal Fry",
-        "description": "",
-        "image": "",
-        "soldOut": false,
-        "prices": [
-          {
-            "id": 223,
-            "label": "Half",
-            "price": 135
-          },
-          {
-            "id": 224,
-            "label": "Full",
-            "price": 180
-          }
-        ]
-      },
-      {
-        "id": 190,
-        "name": "Dal Tadka",
-        "description": "",
-        "image": "",
-        "soldOut": false,
-        "prices": [
-          {
-            "id": 225,
-            "label": "Half",
-            "price": 135
-          },
-          {
-            "id": 226,
-            "label": "Full",
-            "price": 180
-          }
-        ]
-      },
-      {
-        "id": 191,
-        "name": "Dal Butter",
-        "description": "",
-        "image": "",
-        "soldOut": false,
-        "prices": [
-          {
-            "id": 227,
-            "label": "Full",
-            "price": 180
-          }
-        ]
-      },
-      {
-        "id": 192,
-        "name": "Dal Khadi Mitti",
-        "description": "",
-        "image": "",
-        "soldOut": false,
-        "prices": [
-          {
-            "id": 228,
-            "label": "Full",
-            "price": 190
-          }
-        ]
-      }
-    ],
-    "image": "assets/img/category-dal.webp"
   },
   {
     "id": 18,

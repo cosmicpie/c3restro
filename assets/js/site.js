@@ -272,6 +272,15 @@
       }
     }
 
+    function imageSlugFor(name) {
+      return name
+        .normalize("NFKD")
+        .replace(/[\u0300-\u036f]/g, "")
+        .toLowerCase()
+        .replace(/[^a-z0-9]+/g, "-")
+        .replace(/^-+|-+$/g, "");
+    }
+
     function buildDishCard(dish, category) {
       const card = document.createElement("article");
       card.className = "dish-card";
@@ -280,14 +289,6 @@
 
       const photoFrame = document.createElement("div");
       photoFrame.className = "dish-photo-frame";
-      const categoryPhoto = document.createElement("img");
-      categoryPhoto.className = "dish-photo category-photo";
-      categoryPhoto.alt = "";
-      categoryPhoto.loading = "lazy";
-      categoryPhoto.addEventListener("error", () => categoryPhoto.remove(), { once: true });
-      if (category.image) categoryPhoto.src = category.image;
-      else categoryPhoto.hidden = true;
-      photoFrame.appendChild(categoryPhoto);
 
       const image = document.createElement("img");
       image.className = "dish-photo dish-photo-pending";
@@ -295,16 +296,14 @@
       image.loading = "lazy";
       image.addEventListener("load", () => {
         image.classList.remove("dish-photo-pending");
-        categoryPhoto.hidden = true;
       }, { once: true });
-      const imageSlug = dish.name
-        .normalize("NFKD")
-        .replace(/[\u0300-\u036f]/g, "")
-        .toLowerCase()
-        .replace(/[^a-z0-9]+/g, "-")
-        .replace(/^-+|-+$/g, "");
-      const imageCandidates = ["jpg", "jpeg", "png", "webp"]
-        .map((extension) => "assets/img/" + imageSlug + "." + extension);
+      const dishImageSlug = imageSlugFor(dish.name);
+      const categoryImageSlug = imageSlugFor(category.name);
+      const imageExtensions = ["avif", "jpg", "jpeg", "png", "webp"];
+      const imageCandidates = [
+        ...imageExtensions.map((extension) => "assets/img/" + categoryImageSlug + "/" + dishImageSlug + "." + extension),
+        ...imageExtensions.map((extension) => "assets/img/" + dishImageSlug + "." + extension)
+      ];
       if (dish.image) imageCandidates.push(dish.image);
       let imageIndex = 0;
       image.addEventListener("error", () => {
@@ -312,7 +311,8 @@
         if (imageIndex < imageCandidates.length) {
           image.src = imageCandidates[imageIndex];
         } else {
-          image.remove();
+          photoFrame.remove();
+          card.classList.add("dish-card-no-photo");
         }
       });
       image.src = imageCandidates[imageIndex];

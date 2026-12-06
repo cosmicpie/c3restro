@@ -420,6 +420,10 @@ button { color: inherit; }
 .dish-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 11px; }
 .dish-card {
   min-width: 0;
+  display: grid;
+  grid-template-columns: 104px minmax(0, 1fr);
+  grid-template-rows: auto auto;
+  align-items: center;
   overflow: hidden;
   border: 1px solid rgba(151, 125, 67, .2);
   border-radius: 17px;
@@ -428,17 +432,20 @@ button { color: inherit; }
   transition: border-color .2s ease, box-shadow .2s ease, transform .2s ease;
 }
 .dish-card:hover { border-color: rgba(178, 138, 54, .42); box-shadow: var(--shadow-soft); transform: translateY(-1px); }
-.dish-photo-frame { position: relative; width: 100%; height: 126px; overflow: hidden; border-bottom: 1px solid rgba(178,138,54,.15); background: linear-gradient(135deg, #f3ead2, #e6e8e5 58%, #d8c48c); }
+.dish-card-no-photo { grid-template-columns: minmax(0, 1fr); }
+.dish-card-no-photo .dish-copy { grid-column: 1; padding-left: 14px; }
+.dish-card-no-photo .price-list { grid-column: 1; padding-left: 12px; }
+.dish-photo-frame { position: relative; grid-column: 1; grid-row: 1 / span 2; width: 80px; height: 80px; margin: 12px; overflow: hidden; border: 1px solid rgba(178,138,54,.2); border-radius: 14px; background: linear-gradient(135deg, #f3ead2, #e6e8e5 58%, #d8c48c); }
 .dish-photo { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .dish-photo-frame .dish-photo-pending { opacity: 0; }
 .dish-photo-pending { opacity: 0; }
 .dish-photo.image-missing { display: none; }
-.dish-copy { padding: 14px 15px 7px; }
+.dish-copy { grid-column: 2; grid-row: 1; padding: 12px 12px 4px 0; }
 .dish-title-row { display: flex; align-items: start; justify-content: space-between; gap: 10px; }
 .dish-title-row h3 { min-width: 0; margin: 0; color: #302c25; font-family: Georgia, serif; font-size: 18px; font-weight: 500; line-height: 1.25; overflow-wrap: anywhere; }
 .dish-description { display: -webkit-box; overflow: hidden; margin: 5px 0 0; color: #898173; font-size: 10px; line-height: 1.45; -webkit-box-orient: vertical; -webkit-line-clamp: 1; }
 .sold-out-badge { flex: 0 0 auto; padding: 4px 8px; border: 1px solid rgba(184,59,55,.3); border-radius: var(--radius-pill); background: var(--red-pale); color: var(--red); font-size: 8px; font-weight: 700; text-transform: uppercase; }
-.price-list { display: grid; gap: 7px; padding: 6px 12px 12px; }
+.price-list { grid-column: 2; grid-row: 2; display: grid; gap: 5px; padding: 4px 12px 11px 0; }
 .price-option { min-width: 0; display: flex; align-items: center; justify-content: space-between; gap: 8px; padding-top: 7px; border-top: 1px solid rgba(151,125,67,.11); }
 .price-display { min-width: 0; display: inline-flex; align-items: baseline; gap: 6px; }
 .price-label { color: #82786b; font-size: 10px; }
@@ -612,12 +619,14 @@ button { color: inherit; }
   .category-count { font-size: 9px; }
   .dish-grid { grid-template-columns: 1fr; gap: 9px; }
   .dish-card { border-radius: 15px; }
-  .dish-photo-frame { height: 118px; }
-  .dish-copy { padding: 12px 13px 5px; }
+  .dish-photo-frame { width: 72px; height: 72px; margin: 10px; border-radius: 13px; }
+  .dish-copy { padding: 10px 10px 3px 0; }
+  .dish-card-no-photo .dish-copy { padding: 10px 10px 3px 13px; }
+  .dish-card-no-photo .price-list { padding: 3px 10px 10px 12px; }
   .dish-title-row h3 { max-width: none; font-size: 17px; line-height: 1.28; overflow-wrap: anywhere; }
   .dish-description { margin-top: 4px; font-size: 10px; }
-  .price-list { display: flex; flex-wrap: wrap; gap: 7px; padding: 7px 10px 10px; }
-  .price-option { flex: 1 1 132px; min-width: 0; gap: 6px; padding-top: 7px; }
+  .price-list { display: grid; gap: 4px; padding: 3px 10px 10px 0; }
+  .price-option { min-width: 0; gap: 5px; padding-top: 5px; }
   .price-label { font-size: 9px; }
   .price-value { font-size: 12px; }
   .variant-add-button { min-width: 61px; min-height: 30px; padding-inline: 9px; font-size: 9px; }
@@ -642,6 +651,12 @@ button { color: inherit; }
   .hero-actions .button:first-child { font-size: 12px; }
   .speciality-card { min-height: 194px; }
   .speciality-copy strong { font-size: 16px; }
+  .dish-card { grid-template-columns: 82px minmax(0, 1fr); }
+  .dish-photo-frame { width: 64px; height: 64px; margin: 9px; }
+  .dish-copy { padding-right: 8px; }
+  .price-list { padding-right: 8px; }
+  .dish-card-no-photo .dish-copy { padding-right: 8px; }
+  .dish-card-no-photo .price-list { padding-right: 8px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
