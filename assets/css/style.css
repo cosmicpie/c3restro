@@ -652,6 +652,7 @@ button { color: inherit; }
   .speciality-card { min-height: 194px; }
   .speciality-copy strong { font-size: 16px; }
   .dish-card { grid-template-columns: 82px minmax(0, 1fr); }
+  .dish-card-no-photo { grid-template-columns: minmax(0, 1fr); }
   .dish-photo-frame { width: 64px; height: 64px; margin: 9px; }
   .dish-copy { padding-right: 8px; }
   .price-list { padding-right: 8px; }
