@@ -120,7 +120,8 @@
           <input id="latitude" type="hidden"><input id="longitude" type="hidden">
 
           <label for="customer-phone">Phone <span>Optional</span></label>
-          <input id="customer-phone" name="phone" type="tel" inputmode="numeric" autocomplete="tel" maxlength="15" placeholder="10–15 digits">
+          <input id="customer-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="98765 43210">
+          <small class="field-help">Spaces chalegi; 10 digits par +91 automatically add hoga.</small>
           <p class="field-error" id="phone-error" aria-live="polite"></p>
 
           <p class="checkout-total">Order total <strong id="checkout-total">₹0</strong></p>

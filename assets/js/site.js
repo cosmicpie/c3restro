@@ -8,6 +8,19 @@
     return String(value || "").replace(/\D/g, "");
   }
 
+  function normalizeCustomerPhone(value) {
+    const original = String(value || "").trim();
+    if (!original) return { valid: true, digits: "" };
+
+    // Let customers type spaces or common phone separators without failing validation.
+    const compact = original.replace(/[\s()-]/g, "");
+    if (!/^\+?\d+$/.test(compact)) return { valid: false, digits: "" };
+
+    let digits = compact.replace(/\D/g, "");
+    if (digits.length === 10) digits = "91" + digits;
+    return { valid: /^\d{10,15}$/.test(digits), digits };
+  }
+
   function phoneDisplay(value) {
     const digits = cleanDigits(value);
     if (digits.length === 12 && digits.slice(0, 2) === "91") {
@@ -542,7 +555,7 @@
       if (Number.isFinite(latitude) && Number.isFinite(longitude) && savedCoordinates.latitude !== "" && savedCoordinates.longitude !== "") {
         lines.push("Map: https://www.google.com/maps?q=" + latitude + "," + longitude);
       }
-      if (phone) lines.push("Phone: " + phone);
+      if (phone) lines.push("Phone: " + phoneDisplay(phone));
       cart.forEach((item, index) => {
         lines.push((index + 1) + ". " + item.name + " (" + item.label + ") x " + item.quantity + " = " + amount(item.price * item.quantity));
       });
@@ -557,7 +570,10 @@
       clearCheckoutErrors();
       const name = document.getElementById("customer-name").value.trim();
       const location = document.getElementById("customer-location").value.trim();
-      const phone = document.getElementById("customer-phone").value.trim();
+      const phoneInput = document.getElementById("customer-phone");
+      const enteredPhone = phoneInput.value;
+      const normalizedPhone = normalizeCustomerPhone(enteredPhone);
+      const phone = normalizedPhone.digits;
       let firstInvalid = null;
       if (name.length < 2 || name.length > 60) {
         showError("name-error", "Naam 2 se 60 characters ka hona chahiye.");
@@ -567,9 +583,9 @@
         showError("location-error", "Apna address, area ya landmark 5 se 200 characters mein likhein.");
         firstInvalid = firstInvalid || document.getElementById("customer-location");
       }
-      if (phone && !/^\d{10,15}$/.test(phone)) {
-        showError("phone-error", "Phone mein country code ke saath 10–15 digits likhein.");
-        firstInvalid = firstInvalid || document.getElementById("customer-phone");
+      if (!normalizedPhone.valid) {
+        showError("phone-error", "10–15 digits likhein. Spaces allowed hain; 10 digits par +91 khud jud jayega.");
+        firstInvalid = firstInvalid || phoneInput;
       }
       if (!cart.length) {
         const status = document.getElementById("checkout-status");
@@ -586,6 +602,8 @@
         firstInvalid.focus();
         return;
       }
+
+      if (phone) phoneInput.value = phone;
 
       const message = buildWhatsAppMessage(name, location, phone);
       const url = "https://wa.me/" + whatsAppNumber + "?text=" + encodeURIComponent(message);
