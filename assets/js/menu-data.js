@@ -133,7 +133,7 @@ window.C3_MENU_DATA = [
         "id": 2,
         "name": "Onion Capsicum Pizza",
         "description": "",
-        "image": "",
+        "image": "assets/img/pizza/onion-capsicum-pizza.webp",
         "soldOut": false,
         "prices": [
           {
@@ -147,7 +147,7 @@ window.C3_MENU_DATA = [
         "id": 3,
         "name": "Corn Cheese Pizza",
         "description": "",
-        "image": "",
+        "image": "assets/img/pizza/corn-cheese-pizza.avif",
         "soldOut": false,
         "prices": [
           {
@@ -161,7 +161,7 @@ window.C3_MENU_DATA = [
         "id": 4,
         "name": "Paneer Cheese Pizza",
         "description": "",
-        "image": "",
+        "image": "assets/img/pizza/paneer-cheese-pizza.jpeg",
         "soldOut": false,
         "prices": [
           {
@@ -173,9 +173,9 @@ window.C3_MENU_DATA = [
       },
       {
         "id": 5,
-        "name": "Cheese Pizza (verify naam)",
+        "name": "Cheese Pizza",
         "description": "",
-        "image": "",
+        "image": "assets/img/pizza/cheese-pizza.jpeg",
         "soldOut": false,
         "prices": [
           {
@@ -187,9 +187,9 @@ window.C3_MENU_DATA = [
       },
       {
         "id": 6,
-        "name": "Veg Pizza (verify naam)",
+        "name": "Veg Pizza",
         "description": "",
-        "image": "",
+        "image": "assets/img/pizza/veg-pizza.jpeg",
         "soldOut": false,
         "prices": [
           {
@@ -201,9 +201,9 @@ window.C3_MENU_DATA = [
       },
       {
         "id": 7,
-        "name": "Tomato Corn Pizza (verify naam)",
+        "name": "Tomato Corn Pizza",
         "description": "",
-        "image": "",
+        "image": "assets/img/pizza/tomato-corn-pizza.jpeg",
         "soldOut": false,
         "prices": [
           {
@@ -1082,7 +1082,7 @@ window.C3_MENU_DATA = [
         "id": 63,
         "name": "Sarson ka Saag (sardi mein)",
         "description": "",
-        "image": "",
+        "image": "assets/img/sabzi/sarson-ka-saag.jpeg",
         "soldOut": false,
         "prices": [
           {
